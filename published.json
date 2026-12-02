@@ -762,6 +762,38 @@
       "mode": "vista",
       "status": "skipped",
       "note": "2026-11-26-invitations → threads: 13h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-02T10:53:13.482Z",
+      "id": "2026-12-01-tablet",
+      "platform": "bluesky",
+      "mode": "api",
+      "status": "skipped",
+      "note": "2026-12-01-tablet → bluesky: 20h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-02T10:53:13.482Z",
+      "id": "2026-12-01-tablet",
+      "platform": "mastodon",
+      "mode": "api",
+      "status": "skipped",
+      "note": "2026-12-01-tablet → mastodon: 20h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-02T10:53:13.483Z",
+      "id": "2026-12-01-tablet",
+      "platform": "instagram",
+      "mode": "vista",
+      "status": "skipped",
+      "note": "2026-12-01-tablet → instagram: 20h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-02T10:53:13.483Z",
+      "id": "2026-12-01-tablet",
+      "platform": "threads",
+      "mode": "vista",
+      "status": "skipped",
+      "note": "2026-12-01-tablet → threads: 20h late (limit 12h); skipped"
     }
   ]
 }
