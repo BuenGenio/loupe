@@ -794,6 +794,22 @@
       "mode": "vista",
       "status": "skipped",
       "note": "2026-12-01-tablet → threads: 20h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-04T08:23:32.024Z",
+      "id": "2026-12-03-patches",
+      "platform": "bluesky",
+      "mode": "api",
+      "status": "skipped",
+      "note": "2026-12-03-patches → bluesky: 17h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-04T08:23:32.024Z",
+      "id": "2026-12-03-patches",
+      "platform": "mastodon",
+      "mode": "api",
+      "status": "skipped",
+      "note": "2026-12-03-patches → mastodon: 17h late (limit 12h); skipped"
     }
   ]
 }
