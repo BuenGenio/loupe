@@ -810,6 +810,38 @@
       "mode": "api",
       "status": "skipped",
       "note": "2026-12-03-patches → mastodon: 17h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-06T13:28:01.951Z",
+      "id": "2026-12-05-dark",
+      "platform": "bluesky",
+      "mode": "api",
+      "status": "skipped",
+      "note": "2026-12-05-dark → bluesky: 21h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-06T13:28:01.957Z",
+      "id": "2026-12-05-dark",
+      "platform": "mastodon",
+      "mode": "api",
+      "status": "skipped",
+      "note": "2026-12-05-dark → mastodon: 21h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-06T13:28:01.958Z",
+      "id": "2026-12-05-dark",
+      "platform": "instagram",
+      "mode": "vista",
+      "status": "skipped",
+      "note": "2026-12-05-dark → instagram: 21h late (limit 12h); skipped"
+    },
+    {
+      "publishedAt": "2026-12-06T13:28:01.958Z",
+      "id": "2026-12-05-dark",
+      "platform": "threads",
+      "mode": "vista",
+      "status": "skipped",
+      "note": "2026-12-05-dark → threads: 21h late (limit 12h); skipped"
     }
   ]
 }
